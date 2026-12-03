@@ -6,7 +6,7 @@ import { Localized } from './i18n';
 
 export type IconName =
   | 'uiux' | 'ads' | 'branding' | 'mockup' | 'whatsapp'
-  | 'wordpress' | 'vibe' | 'landing' | 'seo' | 'analysis'
+  | 'vibe' | 'landing' | 'seo' | 'analysis'
   | 'discover' | 'position' | 'design' | 'launch'
   | 'clarity' | 'presence' | 'performance'
   | 'social' | 'video' | 'paidads' | 'analytics' | 'comms' | 'automation';
@@ -22,8 +22,8 @@ export interface Service {
 export const SERVICES: Service[] = [
   {
     id: 'digital-platforms', icon: 'uiux', featured: true,
-    title: { en: 'Web Applications & Business Dashboards', ar: 'تطبيقات الويب ولوحات تحكم الأعمال' },
-    desc: { en: 'Purpose-built portals, dashboards, and web applications that connect customers, teams, data, and daily operations.', ar: 'بوابات ولوحات تحكم وتطبيقات ويب مخصصة تربط العملاء والفرق والبيانات والعمليات اليومية.' },
+    title: { en: 'Full-stack Development & Business Platforms', ar: 'التطوير البرمجي المتكامل ومنصات الأعمال' },
+    desc: { en: 'Complete software engineering—from frontend interfaces and backend services to APIs, PostgreSQL databases, and deployable business platforms.', ar: 'هندسة برمجية متكاملة من الواجهات والخدمات الخلفية إلى واجهات البرمجة وقواعد بيانات PostgreSQL ومنصات الأعمال.' },
   },
   {
     id: 'automation-integrations', icon: 'automation', featured: true,
@@ -52,12 +52,12 @@ export const SERVICES: Service[] = [
   },
   {
     id: 'web-development',
-    icon: 'wordpress',
+    icon: 'design',
     featured: true,
     title: { en: 'Website Development', ar: 'تطوير المواقع' },
     desc: {
-      en: 'Fast, refined WordPress and custom-coded websites for companies, clinics, portfolios, service businesses, and landing-driven business sites.',
-      ar: 'مواقع ووردبريس ومواقع مبرمجة سريعة وأنيقة للشركات والعيادات ومعارض الأعمال والخدمات والمواقع المبنية حول صفحات هبوط.',
+      en: 'Fast, refined custom-coded websites for companies, clinics, portfolios, service businesses, and landing-driven business sites.',
+      ar: 'مواقع مبرمجة سريعة وأنيقة للشركات والعيادات ومعارض الأعمال والخدمات والمواقع المبنية حول صفحات هبوط.',
     },
   },
   {
@@ -134,7 +134,7 @@ export const SERVICES_PREVIEW: Service[] = [
     desc: { en: 'Connected interfaces and operational workspaces that make complex work feel effortless.', ar: 'واجهات ومساحات عمل مترابطة تجعل المهام المعقدة أسهل وأوضح.' },
   },
   {
-    id: 'web-development', icon: 'wordpress',
+    id: 'web-development', icon: 'design',
     title: { en: 'Custom Websites & Frontend Engineering', ar: 'مواقع مخصصة وتطوير الواجهات' },
     desc: { en: 'Distinctive, high-performance websites built for accessibility, speed, and real customer journeys.', ar: 'مواقع مميزة وعالية الأداء تُبنى للسرعة وسهولة الوصول ورحلات العملاء الحقيقية.' },
   },
@@ -300,8 +300,8 @@ export const DISCIPLINES: Discipline[] = [
     icon: 'uiux',
     title: { en: 'Web & Interfaces', ar: 'الويب والواجهات' },
     desc: {
-      en: 'UI/UX, WordPress, coded sites, and conversion-built pages.',
-      ar: 'واجهات وتجربة، ووردبريس، مواقع مبرمجة، وصفحات مبنية للتحويل.',
+      en: 'UI/UX, custom-coded websites, and conversion-built pages.',
+      ar: 'واجهات وتجربة، مواقع مبرمجة، وصفحات مبنية للتحويل.',
     },
   },
   {
